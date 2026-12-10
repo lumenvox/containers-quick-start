@@ -159,7 +159,7 @@ be able to make requests to the APIs.
 and is not permanently added to your PATH. To persist it, add the following to
 your `~/.bashrc` (adjust the path to where you ran the installer):
 ```shell
-export PATH=$PATH:$HOME/istio-1.30.1/bin
+export PATH=$PATH:$HOME/istio-1.32.1/bin
 ```
 
 The installing user is also added to the `docker` group during installation.

@@ -225,8 +225,8 @@ fi
 K8S_VERSION="1.35"
 CRICTL_VERSION="v1.35.0"
 CALICO_VERSION="v3.30.7"
-GATEWAY_API_VERSION="v1.2.1"
-ISTIO_VERSION="1.30.1"
+GATEWAY_API_VERSION="v1.7.0"
+ISTIO_VERSION="1.32.1"
 # registry.istio.io/release and gcr.io/istio-release are being retired; override with ISTIO_HUB=<mirror>.
 ISTIO_HUB="${ISTIO_HUB:-docker.io/istio}"
 

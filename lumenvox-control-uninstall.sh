@@ -95,7 +95,7 @@ log "2. Removing Gateway API CRDs (and ingress-nginx / Linkerd, if found)..."
 
 # Remove Gateway API CRDs applied during install
 if command -v kubectl &>/dev/null; then
-    GATEWAY_API_VERSION="v1.2.1"
+    GATEWAY_API_VERSION="v1.7.0"
     run kubectl delete \
         -f "https://github.com/kubernetes-sigs/gateway-api/releases/download/${GATEWAY_API_VERSION}/standard-install.yaml" \
         --ignore-not-found=true
